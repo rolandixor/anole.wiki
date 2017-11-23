@@ -1,0 +1,1 @@
+Theming in Anole will be different from what you may be accustomed to. Instead of theming individual elements, you'll be able to rely on wildcards, and using a theme template, you should be able to pump out new themes rapidly.
